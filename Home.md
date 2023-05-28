@@ -7,6 +7,11 @@ Here you can see a lot of information about this mod but also you can check my o
 * [OGRE CRAFT](https://github.com/Vicale200/ogreCraft/wiki)
 
 ## MORE SPIDERS INFO
-
-
-
+Little knowledge
+***
+### ENTITIES
+* [BONE SPIDER](https://github.com/Vicale200/more_spiders/wiki/Bone-Spider)
+* [ENDER SPIDER](https://github.com/Vicale200/more_spiders/wiki/Ender-Spider)
+* [ENDSTONE SPIDER](https://github.com/Vicale200/more_spiders/wiki/Endstone-Spider)
+* [IRON SPIDER](https://github.com/Vicale200/more_spiders/wiki/Iron-Spider)
+* [MECHANICAL SPIDER](https://github.com/Vicale200/more_spiders/wiki/Mechanical-Spider)
